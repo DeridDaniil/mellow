@@ -1,7 +1,12 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { sectionLinks } from "../../lib/site";
-import { ArrowRight, ArrowUpRight, LockIcon } from "../ui/Icons";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  CloseIcon,
+  LockIcon,
+} from "../ui/Icons";
 import { Bubbles, Fish, Sparkle } from "../decor/Doodles";
 
 type Props = {
@@ -59,14 +64,22 @@ export function MobileMenu({ open, onClose, ctaLabel, ctaTo }: Props) {
 
               <div className="relative p-4 sm:p-5">
                 {/* Header row */}
-                <div className="mb-3 flex items-center justify-between">
+                <div className="mb-3 flex items-center justify-between gap-3">
                   <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-ink bg-accent px-2.5 py-1 text-[0.65rem] font-extrabold uppercase tracking-[0.16em]">
                     <span className="h-1.5 w-1.5 rounded-full bg-ink" />
                     Mellow menu
                   </span>
-                  <span className="rounded-full border-2 border-dashed border-ink/30 px-2 py-0.5 text-[0.6rem] font-bold uppercase tracking-wider text-charcoal/55">
-                    Esc to close
-                  </span>
+
+                  {/* Explicit close button — primary close affordance on
+                      mobile (Escape and backdrop also close the panel). */}
+                  <button
+                    type="button"
+                    onClick={onClose}
+                    aria-label="Close menu"
+                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border-2 border-ink bg-paper shadow-offset-xs transition-all duration-150 hover:-translate-x-[1px] hover:-translate-y-[1px] hover:bg-accent hover:shadow-offset-sm active:translate-x-0 active:translate-y-0 active:shadow-none"
+                  >
+                    <CloseIcon className="h-5 w-5" />
+                  </button>
                 </div>
 
                 {/* Nav as pastel mini-cards (2 col grid) */}
