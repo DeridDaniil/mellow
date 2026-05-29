@@ -1,73 +1,139 @@
-# Mellow 🐟
+# Mellow
 
 **Track your mood. Find your flow.**
 
-A playful SaaS landing page for **Mellow** — a (fictional) daily mood & focus
-tracker that helps people understand their energy, mood, and focus patterns
-_without turning self-care into another task_.
+A playful SaaS landing page for Mellow — a daily mood, energy, focus, and
+habit tracker concept built around gentle self-reflection rather than rigid
+productivity. Mellow is a portfolio / demo project; it is not a medical
+product and does not provide medical advice.
 
-> This is a **portfolio / demo project**. Mellow is **not** a medical product,
-> does not diagnose or treat anything, and ships with no backend — all numbers,
-> charts, and insights shown are fabricated sample data.
+- **Live demo:** https://mellow-tawny.vercel.app/
+- **Repository:** https://github.com/DeridDaniil/mellow
 
-## ✨ Highlights
+---
 
-- **Light, playful productivity aesthetic** — white canvas, charcoal ink, a
-  neon-green accent, soft pastel cards, and chunky `2px / 4px` offset shadows.
-- **Custom design system** built on Tailwind tokens (colors, offset shadows,
-  float/swim/bob keyframes) plus a small kit of hand-drawn line-art doodles
-  (fish, clouds, bubbles, squiggles) used as a subtle "flow" metaphor.
-- **Twelve home sections** — header, hero, problem, solution, product preview,
-  features, how it works, use cases, privacy/trust, FAQ, final CTA, footer.
-- **A bento dashboard mockup** with a fake-UI mood picker, energy chart, focus
-  timeline, habit tags, and a weekly insight card.
-- **Fully responsive** — graceful stacking on tablet and mobile, no horizontal
-  overflow, accessible focus styles, skip-link, and `prefers-reduced-motion`
-  support.
+## English
 
-## 🧱 Tech stack
+### About
 
-- [React 18](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
-- [Vite](https://vitejs.dev/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [React Router](https://reactrouter.com/) (Home, Privacy, Terms, 404)
-- [Framer Motion](https://www.framer.com/motion/) for reveals & micro-interactions
-- [Satoshi](https://www.fontshare.com/fonts/satoshi) (single typeface, via
-  Fontshare) — weighted 400/500/700/900 with tightened tracking on headings
+Mellow is the third project in my landing-page portfolio. It demonstrates a
+playful, light-themed SaaS aesthetic — white canvas, charcoal borders, a
+neon-green accent, soft pastel cards, and chunky offset shadows — paired with
+fake-UI dashboards that hint at how a calm mood/focus tracker might look and
+feel. All metrics, charts, streaks, and insights shown on the page are
+fabricated sample data.
 
-## 🚀 Getting started
+### Tech stack
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- React Router
+
+### Features
+
+- Responsive landing page (desktop, tablet, mobile)
+- Playful SaaS visual style with a custom design system
+- Mood and focus tracker concept, framed for self-reflection
+- Daily check-in dashboard mockups (mood, energy, focus, sleep, habits)
+- Animated header, mobile menu, and footer (Framer Motion)
+- Decorative line-art flow / fish elements as a subtle motion metaphor
+- Standalone Privacy Policy and Terms & Conditions pages
+
+### Sections
+
+- Hero
+- Problem
+- Solution
+- Product Preview
+- Features
+- How it works
+- Use cases
+- Privacy / Trust
+- FAQ
+- Final CTA
+- Footer
+
+### Getting started
 
 ```bash
 npm install      # install dependencies
-npm run dev      # start the dev server (http://localhost:5173)
+npm run dev      # start the dev server
 npm run build    # type-check + production build
 npm run preview  # preview the production build
 ```
 
-## 🗂️ Structure
+### Disclaimer
 
+This is a portfolio / demonstration project. Mellow does not collect real user
+data, does not diagnose, treat, or replace professional medical or mental
+health support, and is not a substitute for qualified care.
+
+---
+
+## Русский
+
+### О проекте
+
+Mellow — третий лендинг в моём портфолио. Это playful SaaS landing page для
+концепта приложения по отслеживанию настроения, энергии, фокуса и привычек,
+построенного вокруг мягкой саморефлексии, а не жёсткой продуктивности. Mellow
+не медицинский продукт и не даёт медицинских советов; это portfolio / demo
+project.
+
+### Стек
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- React Router
+
+### Возможности
+
+- Адаптивная вёрстка для desktop, tablet и mobile
+- Playful SaaS визуальный стиль с собственной дизайн-системой
+- Концепт трекера настроения и фокуса, оформленный как self-reflection
+- Mockup-карточки daily check-in (mood, energy, focus, sleep, habits)
+- Анимированные header, mobile menu и footer (Framer Motion)
+- Декоративные line-art элементы потока / рыбки как аккуратная метафора
+- Отдельные страницы Privacy Policy и Terms & Conditions
+
+### Секции
+
+- Hero
+- Problem
+- Solution
+- Product Preview
+- Features
+- How it works
+- Use cases
+- Privacy / Trust
+- FAQ
+- Final CTA
+- Footer
+
+### Запуск
+
+```bash
+npm install      # установить зависимости
+npm run dev      # запустить dev-сервер
+npm run build    # type-check + production build
+npm run preview  # предпросмотр production-сборки
 ```
-src/
-├─ components/
-│  ├─ decor/        # line-art SVG doodles (fish, clouds, bubbles…)
-│  ├─ home/         # one component per landing section
-│  ├─ layout/       # Header, Footer, Logo, Layout
-│  ├─ legal/        # shared shell for the legal pages
-│  └─ ui/           # Reveal, SectionHeading, icons
-├─ pages/           # Home, PrivacyPolicy, Terms, NotFound
-├─ lib/             # site config + nav data
-├─ index.css        # Tailwind layers + design-system component classes
-└─ main.tsx         # router + reduced-motion config
-```
 
-## ⚙️ Customizing
+### Дисклеймер
 
-- Swap the `githubUrl` / `liveDemoUrl` placeholders in
-  [`src/lib/site.ts`](src/lib/site.ts) for your own links.
-- Design tokens (colors, shadows, animations) live in
-  [`tailwind.config.js`](tailwind.config.js).
+Это portfolio / demo проект. Mellow не собирает реальные пользовательские
+данные, не диагностирует, не лечит и не заменяет профессиональную медицинскую
+или психологическую помощь.
 
-## 📄 License
+---
 
-Personal portfolio project — free to learn from. The "Mellow" name, fish motif,
-and styling were created for this demo and are independent of any other brand.
+### Links
+
+- Live demo: https://mellow-tawny.vercel.app/
+- GitHub: https://github.com/DeridDaniil/mellow

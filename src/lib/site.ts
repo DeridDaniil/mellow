@@ -10,12 +10,7 @@ export const site = {
   tagline: "Track your mood. Find your flow.",
   description:
     "Mellow helps you understand your energy, mood, and focus patterns — without turning self-care into another task.",
-
-  // TODO: replace with the real GitHub repository URL before publishing.
   githubUrl: "https://github.com/DeridDaniil/mellow",
-
-  // TODO: replace with the deployed demo URL once the project is hosted.
-  // Kept as "#" so it stays an obvious placeholder, not a "live" link.
   liveDemoUrl: "https://mellow-tawny.vercel.app/",
 };
 
