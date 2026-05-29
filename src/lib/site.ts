@@ -12,11 +12,11 @@ export const site = {
     "Mellow helps you understand your energy, mood, and focus patterns — without turning self-care into another task.",
 
   // TODO: replace with the real GitHub repository URL before publishing.
-  githubUrl: "#repo-todo",
+  githubUrl: "https://github.com/DeridDaniil/mellow",
 
   // TODO: replace with the deployed demo URL once the project is hosted.
   // Kept as "#" so it stays an obvious placeholder, not a "live" link.
-  liveDemoUrl: "#demo-todo",
+  liveDemoUrl: "https://mellow-tawny.vercel.app/",
 };
 
 /** In-page section anchors used across the header & footer. */
